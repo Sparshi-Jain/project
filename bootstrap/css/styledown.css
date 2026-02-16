@@ -1,0 +1,133 @@
+/* universal selector */
+* {
+    font-family: "Courier New", Courier, monospace;
+}
+
+h1,
+h3 {
+    color: #b92b27;
+}
+
+/* id selector */
+#login {
+    background-color: white;
+}
+
+#signup {
+    background-color: #b92b27;
+    color: white;
+}
+
+/* class selector */
+.upvote {
+    background-color: green;
+    color: white;
+}
+
+/* descendent selector */
+p a {
+    color: purple;
+    background-color: yellow;
+}
+
+nav ul li a {
+    color: hotpink;
+}
+
+
+/* adjacent sibling combinator -paragraph tag ke baad wali h3 pr lgegi*/
+p+h3 {
+    text-decoration: underline;
+}
+
+.upvote+button {
+    background-color: cornflowerblue;
+    color: white;
+}
+
+
+/* child combinator - ul ke child li pr lgega */
+div>input {
+    background-color: rgba(122, 191, 233, 0.994);
+    color: black;
+    font-weight: 1000;
+}
+
+
+/* attribute selector */
+input[type="text"] {
+    color: rgb(168, 44, 193);
+}
+
+input[type="password"] {
+    color: rgb(9, 10, 11);
+}
+
+input[type] {
+    background-color: rgb(255, 255, 255);
+}
+
+div[id="myid"] p {
+    color: green;
+}
+
+
+/* pseudo class selector */
+
+button:hover {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+h3:hover {
+    text-decoration: overline;
+}
+
+button:active {
+    background-color: hotpink;
+}
+
+p:active {
+    font-weight: bolder;
+    color: red;
+}
+
+input[type="radio"]:checked+label {
+    background-color: rgb(71, 227, 180);
+    color: rgb(52, 71, 148);
+    font-weight: bold;
+}
+div:nth-of-type(1n){
+    background-color:beige;
+    color: rgb(52, 71, 148);
+    font-weight: bold;
+}
+
+/* pseudo element selector */
+h3::first-letter {
+    color: rgb(58, 175, 225);
+    font-size: 2em;
+}
+
+p::first-line {
+    color:rgb(91, 91, 217);
+    font-weight: bold;
+}
+
+p::selection {
+    background-color: rgb(37, 231, 211);
+    color: white;
+}
+/* cascading property:jo chiz badme aai wo lgegi */
+h3{
+    background-color: yellow;
+}
+h3{
+    background-color: rgb(28, 214, 228);
+}
+/* 
+specificity:3 digit number,score is calculated ki kya property lgegi ID>>>class>>>Element */
+
+h3{
+    background-color: rgb(181, 181, 228) !important;
+}

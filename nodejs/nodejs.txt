@@ -1,0 +1,65 @@
+javascript runtime environment-used for server side programming.
+NODE REPL- read ,evaluate,print,loop
+.help-gives us commands
+node filename .js
+Process : This object provides information abpout,and control over current Node.js Process
+process.argv: returns an array containing the command-line arguments passed when the Node.js process was launched.
+node
+> process.version
+'v22.14.0'
+> process.cwd
+[Function: wrappedCwd]
+> process.cwd()
+'E:\\Apnaclg\\nodejs'
+> process.argv
+[ 'C:\\Program Files\\nodejs\\node.exe' ]
+
+PS E:\Apnaclg\nodejs> node script.js hello bye
+hello 0
+hello 1
+hello 2
+hello 3
+hello 4
+bye
+[
+  'C:\\Program Files\\nodejs\\node.exe',
+  'E:\\Apnaclg\\nodejs\\script.js',
+  'hello',
+  'bye'
+]
+
+
+
+let args = process.argv;
+for(let i = 2;i<args.length;i++){
+    console.log("Hello & Welcome to",args[i]);
+}
+PS E:\Apnaclg\nodejs> node script.js ApnaCollege
+Hello & Welcome to ApnaCollege
+
+require() - a built-in function to include external modules that exists in seprate files.
+module.exports a special object.
+
+NPM-Node Package Manager-----is the standard package manager for Node.js
+(library of packages)
+it is a command line tool
+
+npmjs.com //Important
+node modules - the node modules folder contains every installed dependency for your work project
+
+package-lock-json = it records the exact version of every installed dependency,including its sub-dependencies and their versions.
+
+package.json - package.json file contains descriptive and functional metadata about a project,such as name,version and dependencies.
+npm init-to initialise pur project
+
+//local & global installation
+npm install <package name->
+//local installation
+npm install-g<package name>
+
+npm link - it creates a symlink to a globally installed package,allowing you to use it as if it were installed locally.
+
+import -
+we can't selectively load only the peice we need with require but with import,we can selectively
+type:module
+import{} from "./";

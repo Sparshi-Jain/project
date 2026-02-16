@@ -1,0 +1,9 @@
+library-collection of prewritten code for specific task(chhote kamo ke liye)
+eg-axios
+
+framework- set of pre written code that provide a structure for developing software eg-express
+help us to make web app used for server side programming
+npm init 
+
+templating - EJS embedded javascript templates is a simple language that lets you generate HTML markup with plain javascript
+path parameter - /:username

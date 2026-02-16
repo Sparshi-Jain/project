@@ -1,0 +1,63 @@
+#cat {
+    border: 2px solid black;
+    height: 500px;
+    width: 400px;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+}
+
+#dog {
+    border: 2px solid black;
+    height: 500px;
+    width: 400px;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+}
+
+img {
+    height: 200px;
+    width: 390px;
+    align-items: center;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+a {
+    color: rgb(255, 0, 0);
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+h1{
+    text-align: center;
+}
+span {
+    color: brown;
+    text-transform: capitalize;
+}
+
+.pet {
+    font-size: 20px;
+
+    font-weight: bolder;
+}
+
+p {
+    margin: 8px;
+    text-align: center;
+}
+
+#pets {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+@media (max-width: 376px) {
+    #pets {
+        flex-wrap: wrap;
+    }
+}

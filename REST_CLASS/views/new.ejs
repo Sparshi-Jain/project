@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create new post</title>
+</head>
+<body>
+    <h1>Create a new post</h1>
+
+    <!-- ✅ FORM TAG wraps everything -->
+    <form method="POST" action="/posts/new">
+        <input type="text" name="username" placeholder="Enter username" required> 
+        <br><br>
+
+        <textarea name="comment" placeholder="Write your post" required></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

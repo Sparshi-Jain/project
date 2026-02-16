@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!--id=unique name-->
+
+<body>
+    <form action="/server">
+        <label>
+            username:
+            <input type="text">
+        </label><!--cursor-->
+        <br />
+
+        <label>
+            Number:
+            <input type="number" placeholder="enter number">
+        </label>
+        <br>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" placeholder="enter password" id="password" name="abcd">
+        </div>
+        <br>
+
+        <div>
+            <label for="time">Time</label>
+            <input type="time" placeholder="enter current time" id="time">
+        </div>
+        <br>
+
+        <div>
+            <label for="checkbox">Checkbox</label>
+            <input type="checkbox" id="checkbox">
+        </div>
+        <br>
+
+        Color:
+        <input type="color">
+        <br />
+
+        Button:
+        <input type="button">
+        <br />
+
+        Date:
+        <input type="date">
+        <br />
+
+        email:
+        <input type="email">
+        <br />
+
+        file:
+        <input type="file">
+        <br />
+
+        image:
+        <input type="image">
+        <br />
+
+        radio:
+        <input type="radio">
+        <br />
+
+        range:
+        <input type="range">
+        <br />
+
+        <label for="reset">Reset:</label>
+        <input type="reset" id="reset" placeholder="username" name="rst">
+        <br />
+
+        <!-- submit:
+        <input type="submit"> -->
+
+        <br />
+        url:
+        <input type="url">
+        <input type="button">
+        <input type="submit" name="" id="">
+
+        <button>
+            Click Me
+        </button>
+        <button type="reset">Reset</button>
+    </form>
+    <hr>
+    <form action="https://www.youtube.com/results">enter anything on yt:
+        <input type="text" name="search_query">
+        <button>search</button>
+    </form>
+
+</body>
+<form action="https://www.google.com/search">
+    <input type="text" name="q" placeholder="search">
+    <button>search</button>
+
+    <input type="checkbox" name="Age" id="age" checked />
+    <label for="age">I am 18+</label>
+    <br>
+    <input type="radio" name="fruit" id="apple" value="apple" />
+    <label for="apple">Apple</label>
+    <br>
+    <input type="radio" name="fruit" id="banana" value="banana" />
+    <label for="banana">Banana</label>
+    <br>
+
+
+</form>
+<form action="/server">
+    <div>
+        <input type="checkbox" id="math" name="subjects" value="math" />
+        <label for="math">math</label>
+        <input type="checkbox" id="science" name="subjects" value="science" />
+        <label for="science">science</label>
+        <input type="checkbox" id="bio" name="subjects" value="bio" />
+        <label for="bio">bio</label>
+        <input type="checkbox" id="english" name="subjects" value="english" />
+        <label for="english">english</label>
+        <button>submit</button>
+    </div>
+</form>
+
+<form action="/server">
+    <div>
+        choose your profession
+        <select name="profession" id="profession">
+            <option>Select your option</option>
+            <option value="student">Student</option>
+            <option value="dev">Developer</option>
+        </select>
+    </div>
+    <div>
+        <label for="vol">Select volume level:</label>
+        <input type="range" id="vol" min="0" max="100" name="vol" step="10">
+        <button>submit</button>
+    </div>
+    <br>
+    <div>
+        <label for="Feedback">Please give your valueable feedback:</label>
+        <br>
+        <textarea name="feedback" id="feedback" placeholder="write your feedback here" cols="30" rows="0"></textarea>
+        <button>submit</button>
+    </div>
+</form>
+
+</html>

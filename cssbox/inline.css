@@ -1,0 +1,21 @@
+h2{
+    display: inline;
+    background-color: rgb(157, 200, 237);
+}
+span{
+    
+    background-color: rgb(232, 165, 211);
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 30px;/*sirf left right padding kaam karega*/
+    margin: 30px;/*sirf left right margin kaam karega*/
+}
+div{
+    background-color: rgb(232, 165, 211);
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 30px;/*sirf left right padding kaam karega*/
+    margin: 30px;/*sirf left right margin kaam karega*/
+}

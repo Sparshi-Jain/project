@@ -1,0 +1,18 @@
+#navbar{
+    height: 50px;
+    width: 900px;
+   
+    border: 2px rgb(14, 157, 140) solid;
+    border-radius: 8px;
+    background-color:pink;
+    margin: 15px;
+}
+.home{
+    height: 50px;
+    width: 80px;
+    display: inline-block;
+    margin: 10px;
+    font-size: 24px;
+    justify-content:center;
+    
+}

@@ -1,0 +1,38 @@
+PS E:\Apnaclg\express.js\EJSDIR> npm init -y
+Wrote to E:\Apnaclg\express.js\EJSDIR\package.json:
+
+{
+  "name": "ejsdir",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
+
+
+
+PS E:\Apnaclg\express.js\EJSDIR> npm init -y
+
+
+PS E:\Apnaclg\express.js\EJSDIR> npm i express
+
+added 67 packages, and audited 68 packages in 4s
+
+14 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS E:\Apnaclg\express.js\EJSDIR> npm i ejs
+
+added 8 packages, and audited 76 packages in 3s
+
+14 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS E:\Apnaclg\express.js\EJSDIR> touch index.js

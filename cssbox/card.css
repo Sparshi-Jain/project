@@ -1,0 +1,52 @@
+#one{
+
+    height: 450px;
+    width: 250px;
+    box-shadow: 2px 4px 8px rgb(0, 0, 0);       
+    border: 2px solid black; 
+    margin: 10px;
+    display: inline-block;
+    border-radius: 20px 5px 20px 5px;
+    transition: 1s;
+}
+img{
+    width: 100%;
+    border-radius:20px 5px 2px 2px;
+    background-color: plum;
+    object-fit:cover;
+}
+.desc{
+    padding: 0 5px 0 5px;
+}
+#one:hover{
+    box-shadow: 4px 8px 16px rgb(14, 138, 170);
+}
+#p{
+    border: 2px solid black;
+    background-color: green;
+}
+#p2{
+    background-color: yellow;
+    position:static;/* as it is rhega */
+    top: 100px;
+    left: 100px;
+
+}
+#p3{
+    background-color: yellow;
+    position:relative;/* offset realtive to itself */
+    top: 100px;
+    left: 100px;
+}
+#p4{
+    background-color: yellow;
+    position:absolute;/* offset relative to the parent */
+    top: 100px;
+    left: 100px;
+}
+#p5{
+    background-color: yellow;
+    position:fixed;/* offset relative to the viewport */
+    top: 100px;
+    left: 100px;
+}
